@@ -10,8 +10,8 @@
   },
   "dependencies": {
     "@observablehq/framework": "^1.13.1",
-    "d3-dsv": "^3.0.1",
-    "d3-time-format": "^4.1.0"
+    "d3-dsv": "^3.0.2",
+    "d3-time-format": "^4.1.1"
   },
   "devDependencies": {
     "rimraf": "^6.1.4"
