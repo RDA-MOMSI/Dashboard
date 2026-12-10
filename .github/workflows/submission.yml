@@ -31,8 +31,8 @@ jobs:
             data_string: ${{ steps.set-data.outputs.data }}
         if: fromJSON(needs.validation.outputs.authorised-actor) && fromJSON(needs.validation.outputs.has-genomics)
         steps:
-            - uses: actions/checkout@v4
-            - uses: actions/setup-node@v4
+            - uses: actions/checkout@v7
+            - uses: actions/setup-node@v7
               with:
                 node-version: '20'
             - uses: stefanbuck/github-issue-parser@v3
@@ -43,7 +43,7 @@ jobs:
             - run: echo '${{ steps.issue-parser.outputs.jsonString }}' > submission.json
             - run: cat submission.json
             - name: Upload submission result
-              uses: actions/upload-artifact@v4
+              uses: actions/upload-artifact@v7
               with:
                 name: submission_data
                 path: submission.json
@@ -55,8 +55,8 @@ jobs:
             data_string: ${{ steps.set-data.outputs.data }}
         if: fromJSON(needs.validation.outputs.authorised-actor) && fromJSON(needs.validation.outputs.has-proteomics)
         steps:
-            - uses: actions/checkout@v4
-            - uses: actions/setup-node@v4
+            - uses: actions/checkout@v7
+            - uses: actions/setup-node@v7
               with:
                 node-version: '20'
             - uses: stefanbuck/github-issue-parser@v3
@@ -67,7 +67,7 @@ jobs:
             - run: echo '${{ steps.issue-parser.outputs.jsonString }}' > submission.json
             - run: cat submission.json
             - name: Upload submission result
-              uses: actions/upload-artifact@v4
+              uses: actions/upload-artifact@v7
               with:
                 name: submission_data
                 path: submission.json
@@ -79,8 +79,8 @@ jobs:
             data_string: ${{ steps.set-data.outputs.data }}
         if: fromJSON(needs.validation.outputs.authorised-actor) && fromJSON(needs.validation.outputs.has-metabolomics)
         steps:
-            - uses: actions/checkout@v4
-            - uses: actions/setup-node@v4
+            - uses: actions/checkout@v7
+            - uses: actions/setup-node@v7
               with:
                 node-version: '20'
             - uses: stefanbuck/github-issue-parser@v3
@@ -91,7 +91,7 @@ jobs:
             - run: echo '${{ steps.issue-parser.outputs.jsonString }}' > submission.json
             - run: cat submission.json
             - name: Upload submission result
-              uses: actions/upload-artifact@v4
+              uses: actions/upload-artifact@v7
               with:
                 name: submission_data
                 path: submission.json
@@ -103,8 +103,8 @@ jobs:
             data_string: ${{ steps.set-data.outputs.data }}
         if: fromJSON(needs.validation.outputs.authorised-actor) && fromJSON(needs.validation.outputs.has-universal)
         steps:
-            - uses: actions/checkout@v4
-            - uses: actions/setup-node@v4
+            - uses: actions/checkout@v7
+            - uses: actions/setup-node@v7
               with:
                 node-version: '20'
             - uses: stefanbuck/github-issue-parser@v3
@@ -115,7 +115,7 @@ jobs:
             - run: echo '${{ steps.issue-parser.outputs.jsonString }}' > submission.json
             - run: cat submission.json
             - name: Upload submission result
-              uses: actions/upload-artifact@v4
+              uses: actions/upload-artifact@v7
               with:
                 name: submission_data
                 path: submission.json
@@ -128,14 +128,14 @@ jobs:
             && !cancelled() 
             && (needs.genomics.result == 'success' || needs.proteomics.result == 'success' || needs.metabolomics.result == 'success' || needs.universal.result == 'success')
         steps:
-            - uses: actions/checkout@v4
-            - uses: actions/setup-node@v4
+            - uses: actions/checkout@v7
+            - uses: actions/setup-node@v7
               with:
                 node-version: '20' 
                 cache: "yarn"
 
             - name: Download submission result
-              uses: actions/download-artifact@v4
+              uses: actions/download-artifact@v8
               with:
                 name: submission_data
             - name: Restore data

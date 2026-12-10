@@ -10,8 +10,8 @@ jobs:
     rebuild:
         runs-on: ubuntu-latest
         steps:
-            - uses: actions/checkout@v4
-            - uses: actions/setup-node@v4
+            - uses: actions/checkout@v7
+            - uses: actions/setup-node@v7
               with:
                 node-version: '20' 
                 cache: "yarn"
@@ -39,8 +39,8 @@ jobs:
         needs: [rebuild]
         if: always()
         steps:
-            - uses: actions/checkout@v4
-            - uses: actions/setup-node@v4
+            - uses: actions/checkout@v7
+            - uses: actions/setup-node@v7
               with:
                 node-version: '20' 
                 cache: "yarn"
@@ -56,7 +56,7 @@ jobs:
               run: yarn run build
 
             - name: Upload artifact
-              uses: actions/upload-pages-artifact@v3
+              uses: actions/upload-pages-artifact@v5
               with:
                 path: ./dist
 
@@ -74,4 +74,4 @@ jobs:
             - run: echo "needs.build.result == ${{ needs.build.result == 'success' }}"
             - name: Deploy to GitHub Pages
               id: deployment
-              uses: actions/deploy-pages@v4
+              uses: actions/deploy-pages@v5
