@@ -56,3 +56,4 @@ _The below contributor fields are documented for all merged community contributi
 | #18 | 2026-05-18  | Lindsey N. Anderson | `0000-0002-8741-7823` | Data curation; Writing - original draft | MOMSI_M:00053 | [@lnanderson](https://github.com/lnanderson) |
 | #19 | 2026-11-14  | Lindsey N. Anderson | `0000-0002-8741-7823` | Data curation; Writing - original draft | MOMSI_G:00097 | [@lnanderson](https://github.com/lnanderson) |
 | #20 | 2026-11-24  | Lindsey N. Anderson | `0000-0002-8741-7823` | Data curation; Writing - original draft | MOMSI_U:00069 | [@lnanderson](https://github.com/lnanderson) |
+| #21 | 2026-12-28  | Lindsey N. Anderson | `0000-0002-8741-7823` | Data curation; Writing - original draft | MOMSI_G:00098 | [@lnanderson](https://github.com/lnanderson) |

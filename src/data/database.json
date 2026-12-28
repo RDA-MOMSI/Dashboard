@@ -2649,6 +2649,35 @@
       "CRediT": "Data curation; Writing - original draft",
       "Contributor": "lnanderson",
       "Identifier": "MOMSI_G:00097"
+    },
+    {
+      "Standard Type": "Reporting Guideline",
+      "Status": "Established",
+      "Country": "United States, Germany, United Kingdom",
+      "Domain Class/Subclass": "Genomics/Transcriptomics/Epigenomics",
+      "Application Technology": "High-Throughput Sequencing (HTS)",
+      "Standard Name": "Matrix and Analysis Metadata Standards",
+      "Acronym/Short Name": "MAMS",
+      "Planning": "Computed Analysis Design",
+      "Collection": "N/A",
+      "Processing": "All of the above",
+      "Analysis": "All of the above",
+      "Preservation": "Metadata Storage",
+      "Sharing": "All of the above",
+      "Reuse": "Recommended for Reuse",
+      "Meets Criteria": [
+        "Meets criteria for the MOMSI Standards Collection at FAIRsharing"
+      ],
+      "Active Affiliation(s)": "Project Consortia Collaboration (leads representing the NIH NCI Human Tumor Atlas Network (HTAN) Lung Pre-Cancer Atlas, Wellcome Trust Single Cell Gene Expression Atlas, and the NIH National Heart, Lung, and Blood Institute)",
+      "Homepage": "https://github.com/single-cell-mams/mams/blob/main/specification.md",
+      "Reference Article Citation (DOI)": "https://doi.org/10.1186/s13059-024-03349-w",
+      "Reference Source Code (DOI or URL)": "https://doi.org/10.5281/zenodo.12724192",
+      "FAIRsharing Record (DOI or URL)": "N/A",
+      "Contributor Name": "Lindsey N. Anderson",
+      "Contributor ORCID ID": "0000-0002-8741-7823",
+      "CRediT": "Data curation; Writing - original draft",
+      "Contributor": "lnanderson",
+      "Identifier": "MOMSI_G:00098"
     }
   ],
   "metabolomics": [
