@@ -3,23 +3,23 @@
   "name": "Application Technology",
   "children": [
     {
-      "id": 7460,
+      "id": 4589,
       "name": "Sequencing (general)",
       "children": [
         {
-          "id": 1893,
+          "id": 6990,
           "name": "Genomics",
           "children": [
             {
-              "id": 67,
+              "id": 7029,
               "name": "Genomics",
               "children": [
                 {
-                  "id": 698,
+                  "id": 9348,
                   "name": "Terminology Artefact",
                   "children": [
                     {
-                      "id": 9168,
+                      "id": 7339,
                       "name": "SO",
                       "count": 1,
                       "selfCount": 4,
@@ -28,7 +28,7 @@
                       }
                     },
                     {
-                      "id": 4287,
+                      "id": 2348,
                       "name": "GECKO",
                       "count": 1,
                       "selfCount": 4,
@@ -37,7 +37,7 @@
                       }
                     },
                     {
-                      "id": 9828,
+                      "id": 2464,
                       "name": "ORNASEQ",
                       "count": 1,
                       "selfCount": 4,
@@ -46,7 +46,7 @@
                       }
                     },
                     {
-                      "id": 4279,
+                      "id": 1917,
                       "name": "ARO",
                       "count": 1,
                       "selfCount": 4,
@@ -62,11 +62,11 @@
                   }
                 },
                 {
-                  "id": 9456,
+                  "id": 70,
                   "name": "Model/Format",
                   "children": [
                     {
-                      "id": 9939,
+                      "id": 2518,
                       "name": "FHR",
                       "count": 1,
                       "selfCount": 34,
@@ -75,7 +75,7 @@
                       }
                     },
                     {
-                      "id": 5583,
+                      "id": 3811,
                       "name": "GFF3",
                       "count": 1,
                       "selfCount": 34,
@@ -84,7 +84,7 @@
                       }
                     },
                     {
-                      "id": 7410,
+                      "id": 9979,
                       "name": "VCF",
                       "count": 1,
                       "selfCount": 34,
@@ -93,7 +93,7 @@
                       }
                     },
                     {
-                      "id": 5931,
+                      "id": 9171,
                       "name": "FASTA",
                       "count": 1,
                       "selfCount": 34,
@@ -102,7 +102,7 @@
                       }
                     },
                     {
-                      "id": 2529,
+                      "id": 6683,
                       "name": "FASTQ",
                       "count": 1,
                       "selfCount": 34,
@@ -111,7 +111,7 @@
                       }
                     },
                     {
-                      "id": 5746,
+                      "id": 7777,
                       "name": "ISO 4454:2022",
                       "count": 1,
                       "selfCount": 34,
@@ -120,7 +120,7 @@
                       }
                     },
                     {
-                      "id": 7460,
+                      "id": 7568,
                       "name": "SAM",
                       "count": 1,
                       "selfCount": 34,
@@ -129,7 +129,7 @@
                       }
                     },
                     {
-                      "id": 7534,
+                      "id": 2169,
                       "name": "BEACON",
                       "count": 1,
                       "selfCount": 34,
@@ -138,7 +138,7 @@
                       }
                     },
                     {
-                      "id": 4656,
+                      "id": 8548,
                       "name": "BAM",
                       "count": 1,
                       "selfCount": 34,
@@ -147,7 +147,7 @@
                       }
                     },
                     {
-                      "id": 9664,
+                      "id": 5149,
                       "name": "CLUSTALW",
                       "count": 1,
                       "selfCount": 34,
@@ -156,7 +156,7 @@
                       }
                     },
                     {
-                      "id": 6765,
+                      "id": 8027,
                       "name": "Hi-C",
                       "count": 1,
                       "selfCount": 34,
@@ -165,7 +165,7 @@
                       }
                     },
                     {
-                      "id": 681,
+                      "id": 6851,
                       "name": "PHYLIP",
                       "count": 1,
                       "selfCount": 34,
@@ -174,7 +174,7 @@
                       }
                     },
                     {
-                      "id": 8638,
+                      "id": 2640,
                       "name": "NWK",
                       "count": 1,
                       "selfCount": 34,
@@ -183,7 +183,7 @@
                       }
                     },
                     {
-                      "id": 8628,
+                      "id": 7104,
                       "name": "PhyloXML",
                       "count": 1,
                       "selfCount": 34,
@@ -192,7 +192,7 @@
                       }
                     },
                     {
-                      "id": 127,
+                      "id": 5725,
                       "name": "GenBank ID",
                       "count": 1,
                       "selfCount": 34,
@@ -201,7 +201,7 @@
                       }
                     },
                     {
-                      "id": 6256,
+                      "id": 1323,
                       "name": "ENA EMBL XSD",
                       "count": 1,
                       "selfCount": 34,
@@ -210,7 +210,7 @@
                       }
                     },
                     {
-                      "id": 2503,
+                      "id": 6022,
                       "name": "FAM",
                       "count": 1,
                       "selfCount": 34,
@@ -219,7 +219,7 @@
                       }
                     },
                     {
-                      "id": 1417,
+                      "id": 5104,
                       "name": "AIRR Repertoire",
                       "count": 1,
                       "selfCount": 34,
@@ -228,7 +228,7 @@
                       }
                     },
                     {
-                      "id": 9400,
+                      "id": 4883,
                       "name": "AIRR Rearrangement",
                       "count": 1,
                       "selfCount": 34,
@@ -237,7 +237,7 @@
                       }
                     },
                     {
-                      "id": 2451,
+                      "id": 6704,
                       "name": "ADC API",
                       "count": 1,
                       "selfCount": 34,
@@ -246,7 +246,7 @@
                       }
                     },
                     {
-                      "id": 4007,
+                      "id": 6011,
                       "name": "bigBed",
                       "count": 1,
                       "selfCount": 34,
@@ -255,7 +255,7 @@
                       }
                     },
                     {
-                      "id": 6507,
+                      "id": 78,
                       "name": "CIGAR",
                       "count": 1,
                       "selfCount": 34,
@@ -264,7 +264,7 @@
                       }
                     },
                     {
-                      "id": 8633,
+                      "id": 2338,
                       "name": "bigWig",
                       "count": 1,
                       "selfCount": 34,
@@ -273,7 +273,7 @@
                       }
                     },
                     {
-                      "id": 4924,
+                      "id": 2072,
                       "name": "bedpe",
                       "count": 1,
                       "selfCount": 34,
@@ -282,7 +282,7 @@
                       }
                     },
                     {
-                      "id": 1374,
+                      "id": 6454,
                       "name": "BED",
                       "count": 1,
                       "selfCount": 34,
@@ -291,7 +291,7 @@
                       }
                     },
                     {
-                      "id": 4538,
+                      "id": 7438,
                       "name": "GCDML",
                       "count": 1,
                       "selfCount": 34,
@@ -300,7 +300,7 @@
                       }
                     },
                     {
-                      "id": 4969,
+                      "id": 7781,
                       "name": "FG",
                       "count": 1,
                       "selfCount": 34,
@@ -309,7 +309,7 @@
                       }
                     },
                     {
-                      "id": 1701,
+                      "id": 8896,
                       "name": "ISO/TS 8376:2023",
                       "count": 1,
                       "selfCount": 34,
@@ -318,7 +318,7 @@
                       }
                     },
                     {
-                      "id": 3535,
+                      "id": 7222,
                       "name": "ISO/TS 8392:2023",
                       "count": 1,
                       "selfCount": 34,
@@ -327,7 +327,7 @@
                       }
                     },
                     {
-                      "id": 8416,
+                      "id": 8050,
                       "name": "ISO/TS 20428:2024",
                       "count": 1,
                       "selfCount": 34,
@@ -336,7 +336,7 @@
                       }
                     },
                     {
-                      "id": 707,
+                      "id": 2119,
                       "name": "ISO 21393:2021",
                       "count": 1,
                       "selfCount": 34,
@@ -345,7 +345,7 @@
                       }
                     },
                     {
-                      "id": 3952,
+                      "id": 7108,
                       "name": "ISO/TS 22693:2021",
                       "count": 1,
                       "selfCount": 34,
@@ -354,7 +354,7 @@
                       }
                     },
                     {
-                      "id": 7853,
+                      "id": 9409,
                       "name": "ISO 25720:2009",
                       "count": 1,
                       "selfCount": 34,
@@ -363,7 +363,7 @@
                       }
                     },
                     {
-                      "id": 8256,
+                      "id": 2834,
                       "name": "SRA-XML",
                       "count": 1,
                       "selfCount": 34,
@@ -379,11 +379,11 @@
                   }
                 },
                 {
-                  "id": 7119,
+                  "id": 2140,
                   "name": "Reporting Guideline",
                   "children": [
                     {
-                      "id": 7385,
+                      "id": 5381,
                       "name": "MIxS",
                       "count": 1,
                       "selfCount": 15,
@@ -392,7 +392,7 @@
                       }
                     },
                     {
-                      "id": 5924,
+                      "id": 4596,
                       "name": "GSCID/BRC",
                       "count": 1,
                       "selfCount": 15,
@@ -401,7 +401,7 @@
                       }
                     },
                     {
-                      "id": 7026,
+                      "id": 285,
                       "name": "DMID",
                       "count": 1,
                       "selfCount": 15,
@@ -410,7 +410,7 @@
                       }
                     },
                     {
-                      "id": 2689,
+                      "id": 4219,
                       "name": "EBP1",
                       "count": 1,
                       "selfCount": 15,
@@ -419,7 +419,7 @@
                       }
                     },
                     {
-                      "id": 4024,
+                      "id": 3286,
                       "name": "MIGS-BA",
                       "count": 1,
                       "selfCount": 15,
@@ -428,7 +428,7 @@
                       }
                     },
                     {
-                      "id": 1673,
+                      "id": 3680,
                       "name": "MIGS-EU",
                       "count": 1,
                       "selfCount": 15,
@@ -437,7 +437,7 @@
                       }
                     },
                     {
-                      "id": 2743,
+                      "id": 4392,
                       "name": "MIGS-ORG",
                       "count": 1,
                       "selfCount": 15,
@@ -446,7 +446,7 @@
                       }
                     },
                     {
-                      "id": 1064,
+                      "id": 6572,
                       "name": "MIGS-PI",
                       "count": 1,
                       "selfCount": 15,
@@ -455,7 +455,7 @@
                       }
                     },
                     {
-                      "id": 5136,
+                      "id": 3742,
                       "name": "MIGS-VI",
                       "count": 1,
                       "selfCount": 15,
@@ -464,7 +464,7 @@
                       }
                     },
                     {
-                      "id": 7603,
+                      "id": 5198,
                       "name": "MISAG",
                       "count": 1,
                       "selfCount": 15,
@@ -473,7 +473,7 @@
                       }
                     },
                     {
-                      "id": 8302,
+                      "id": 8548,
                       "name": "MIUViG",
                       "count": 1,
                       "selfCount": 15,
@@ -482,7 +482,7 @@
                       }
                     },
                     {
-                      "id": 9797,
+                      "id": 9104,
                       "name": "STORMS",
                       "count": 1,
                       "selfCount": 15,
@@ -491,7 +491,7 @@
                       }
                     },
                     {
-                      "id": 1351,
+                      "id": 6436,
                       "name": "GA4GH-VRS",
                       "count": 1,
                       "selfCount": 15,
@@ -500,7 +500,7 @@
                       }
                     },
                     {
-                      "id": 6868,
+                      "id": 9736,
                       "name": "MINIMESS",
                       "count": 1,
                       "selfCount": 15,
@@ -509,7 +509,7 @@
                       }
                     },
                     {
-                      "id": 7620,
+                      "id": 2544,
                       "name": "FHIR Genomics",
                       "count": 1,
                       "selfCount": 15,
@@ -525,11 +525,11 @@
                   }
                 },
                 {
-                  "id": 2561,
+                  "id": 3176,
                   "name": "Identifier Schema",
                   "children": [
                     {
-                      "id": 5750,
+                      "id": 4993,
                       "name": "GOLD ID",
                       "count": 1,
                       "selfCount": 3,
@@ -538,7 +538,7 @@
                       }
                     },
                     {
-                      "id": 9018,
+                      "id": 3799,
                       "name": "SAMN",
                       "count": 1,
                       "selfCount": 3,
@@ -547,7 +547,7 @@
                       }
                     },
                     {
-                      "id": 9672,
+                      "id": 3196,
                       "name": "PRJNA",
                       "count": 1,
                       "selfCount": 3,
@@ -570,15 +570,15 @@
               }
             },
             {
-              "id": 6026,
+              "id": 9920,
               "name": "Transcriptomics",
               "children": [
                 {
-                  "id": 7839,
+                  "id": 8516,
                   "name": "Reporting Guideline",
                   "children": [
                     {
-                      "id": 8479,
+                      "id": 9823,
                       "name": "MIxS",
                       "count": 1,
                       "selfCount": 7,
@@ -587,7 +587,7 @@
                       }
                     },
                     {
-                      "id": 2264,
+                      "id": 4464,
                       "name": "MIMS",
                       "count": 1,
                       "selfCount": 7,
@@ -596,7 +596,7 @@
                       }
                     },
                     {
-                      "id": 8866,
+                      "id": 6016,
                       "name": "MIMARKS-SU/MIMARKS-S",
                       "count": 1,
                       "selfCount": 7,
@@ -605,7 +605,7 @@
                       }
                     },
                     {
-                      "id": 5499,
+                      "id": 315,
                       "name": "MIMAG",
                       "count": 1,
                       "selfCount": 7,
@@ -614,7 +614,7 @@
                       }
                     },
                     {
-                      "id": 2395,
+                      "id": 1797,
                       "name": "MINIMESS",
                       "count": 1,
                       "selfCount": 7,
@@ -623,7 +623,7 @@
                       }
                     },
                     {
-                      "id": 486,
+                      "id": 8129,
                       "name": "OORF-TRF",
                       "count": 1,
                       "selfCount": 7,
@@ -632,7 +632,7 @@
                       }
                     },
                     {
-                      "id": 2256,
+                      "id": 9682,
                       "name": "MIMARKS-SP/MIMARKS-C",
                       "count": 1,
                       "selfCount": 7,
@@ -648,11 +648,11 @@
                   }
                 },
                 {
-                  "id": 6433,
+                  "id": 829,
                   "name": "Model/Format",
                   "children": [
                     {
-                      "id": 6410,
+                      "id": 9028,
                       "name": "GFF3",
                       "count": 1,
                       "selfCount": 16,
@@ -661,7 +661,7 @@
                       }
                     },
                     {
-                      "id": 782,
+                      "id": 5616,
                       "name": "FASTQ",
                       "count": 1,
                       "selfCount": 16,
@@ -670,7 +670,7 @@
                       }
                     },
                     {
-                      "id": 4092,
+                      "id": 8714,
                       "name": "NWK",
                       "count": 1,
                       "selfCount": 16,
@@ -679,7 +679,7 @@
                       }
                     },
                     {
-                      "id": 3624,
+                      "id": 9608,
                       "name": "ENA EMBL XSD",
                       "count": 1,
                       "selfCount": 16,
@@ -688,7 +688,7 @@
                       }
                     },
                     {
-                      "id": 8001,
+                      "id": 2515,
                       "name": "AIRR Repertoire",
                       "count": 1,
                       "selfCount": 16,
@@ -697,7 +697,7 @@
                       }
                     },
                     {
-                      "id": 6407,
+                      "id": 6037,
                       "name": "AIRR Rearrangement",
                       "count": 1,
                       "selfCount": 16,
@@ -706,7 +706,7 @@
                       }
                     },
                     {
-                      "id": 5203,
+                      "id": 8330,
                       "name": "ADC API",
                       "count": 1,
                       "selfCount": 16,
@@ -715,7 +715,7 @@
                       }
                     },
                     {
-                      "id": 1846,
+                      "id": 879,
                       "name": "bigBed",
                       "count": 1,
                       "selfCount": 16,
@@ -724,7 +724,7 @@
                       }
                     },
                     {
-                      "id": 1636,
+                      "id": 9510,
                       "name": "CIGAR",
                       "count": 1,
                       "selfCount": 16,
@@ -733,7 +733,7 @@
                       }
                     },
                     {
-                      "id": 3019,
+                      "id": 984,
                       "name": "bigWig",
                       "count": 1,
                       "selfCount": 16,
@@ -742,7 +742,7 @@
                       }
                     },
                     {
-                      "id": 2298,
+                      "id": 896,
                       "name": "bedpe",
                       "count": 1,
                       "selfCount": 16,
@@ -751,7 +751,7 @@
                       }
                     },
                     {
-                      "id": 1884,
+                      "id": 9958,
                       "name": "BED",
                       "count": 1,
                       "selfCount": 16,
@@ -760,7 +760,7 @@
                       }
                     },
                     {
-                      "id": 3337,
+                      "id": 9587,
                       "name": "mirGFF3",
                       "count": 1,
                       "selfCount": 16,
@@ -769,7 +769,7 @@
                       }
                     },
                     {
-                      "id": 3645,
+                      "id": 2469,
                       "name": "FG",
                       "count": 1,
                       "selfCount": 16,
@@ -778,7 +778,7 @@
                       }
                     },
                     {
-                      "id": 8729,
+                      "id": 4279,
                       "name": "SRA-XML",
                       "count": 1,
                       "selfCount": 16,
@@ -787,7 +787,7 @@
                       }
                     },
                     {
-                      "id": 3959,
+                      "id": 2840,
                       "name": "md5sum",
                       "count": 1,
                       "selfCount": 16,
@@ -803,11 +803,11 @@
                   }
                 },
                 {
-                  "id": 9919,
+                  "id": 2211,
                   "name": "Terminology Artefact",
                   "children": [
                     {
-                      "id": 5582,
+                      "id": 3809,
                       "name": "PCL",
                       "count": 1,
                       "selfCount": 2,
@@ -816,7 +816,7 @@
                       }
                     },
                     {
-                      "id": 6835,
+                      "id": 2460,
                       "name": "ORNASEQ",
                       "count": 1,
                       "selfCount": 2,
@@ -832,11 +832,11 @@
                   }
                 },
                 {
-                  "id": 2131,
+                  "id": 494,
                   "name": "Identifier Schema",
                   "children": [
                     {
-                      "id": 4812,
+                      "id": 49,
                       "name": "SAMN",
                       "count": 1,
                       "selfCount": 3,
@@ -845,7 +845,7 @@
                       }
                     },
                     {
-                      "id": 7998,
+                      "id": 1527,
                       "name": "PRJNA",
                       "count": 1,
                       "selfCount": 3,
@@ -854,7 +854,7 @@
                       }
                     },
                     {
-                      "id": 9626,
+                      "id": 1366,
                       "name": "MIXS ID",
                       "count": 1,
                       "selfCount": 3,
@@ -877,15 +877,15 @@
               }
             },
             {
-              "id": 2627,
+              "id": 1051,
               "name": "Multi-omics Applicable",
               "children": [
                 {
-                  "id": 2346,
+                  "id": 9221,
                   "name": "Model/Format",
                   "children": [
                     {
-                      "id": 7013,
+                      "id": 3370,
                       "name": "GTF",
                       "count": 1,
                       "selfCount": 6,
@@ -894,7 +894,7 @@
                       }
                     },
                     {
-                      "id": 2090,
+                      "id": 8231,
                       "name": "HDF5/h5",
                       "count": 1,
                       "selfCount": 6,
@@ -903,7 +903,7 @@
                       }
                     },
                     {
-                      "id": 8596,
+                      "id": 3650,
                       "name": "BioPAX",
                       "count": 1,
                       "selfCount": 6,
@@ -912,7 +912,7 @@
                       }
                     },
                     {
-                      "id": 3940,
+                      "id": 4261,
                       "name": "PED",
                       "count": 1,
                       "selfCount": 6,
@@ -921,7 +921,7 @@
                       }
                     },
                     {
-                      "id": 9890,
+                      "id": 5523,
                       "name": "SBML",
                       "count": 1,
                       "selfCount": 6,
@@ -930,7 +930,7 @@
                       }
                     },
                     {
-                      "id": 7375,
+                      "id": 9017,
                       "name": "FAIRtracks",
                       "count": 1,
                       "selfCount": 6,
@@ -946,11 +946,11 @@
                   }
                 },
                 {
-                  "id": 7055,
+                  "id": 6586,
                   "name": "Identifier Schema",
                   "children": [
                     {
-                      "id": 8422,
+                      "id": 3664,
                       "name": "NCBITaxon",
                       "count": 1,
                       "selfCount": 1,
@@ -966,11 +966,11 @@
                   }
                 },
                 {
-                  "id": 3881,
+                  "id": 8285,
                   "name": "Reporting Guideline",
                   "children": [
                     {
-                      "id": 2285,
+                      "id": 3599,
                       "name": "CDE",
                       "count": 1,
                       "selfCount": 5,
@@ -979,7 +979,7 @@
                       }
                     },
                     {
-                      "id": 3683,
+                      "id": 8227,
                       "name": "MIAPA Checklist",
                       "count": 1,
                       "selfCount": 5,
@@ -988,7 +988,7 @@
                       }
                     },
                     {
-                      "id": 4993,
+                      "id": 8291,
                       "name": "ENA MIxS",
                       "count": 1,
                       "selfCount": 5,
@@ -997,7 +997,7 @@
                       }
                     },
                     {
-                      "id": 5331,
+                      "id": 7971,
                       "name": "MIAPPE",
                       "count": 1,
                       "selfCount": 5,
@@ -1006,7 +1006,7 @@
                       }
                     },
                     {
-                      "id": 6062,
+                      "id": 9763,
                       "name": "STREAMS",
                       "count": 1,
                       "selfCount": 5,
@@ -1022,11 +1022,11 @@
                   }
                 },
                 {
-                  "id": 6168,
+                  "id": 698,
                   "name": "Terminology Artefact",
                   "children": [
                     {
-                      "id": 7746,
+                      "id": 2724,
                       "name": "HGNC",
                       "count": 1,
                       "selfCount": 4,
@@ -1035,7 +1035,7 @@
                       }
                     },
                     {
-                      "id": 6099,
+                      "id": 8904,
                       "name": "MIAPA",
                       "count": 1,
                       "selfCount": 4,
@@ -1044,7 +1044,7 @@
                       }
                     },
                     {
-                      "id": 7187,
+                      "id": 92,
                       "name": "GENO",
                       "count": 1,
                       "selfCount": 4,
@@ -1053,7 +1053,7 @@
                       }
                     },
                     {
-                      "id": 9964,
+                      "id": 6114,
                       "name": "ENVO",
                       "count": 1,
                       "selfCount": 4,
@@ -1076,15 +1076,15 @@
               }
             },
             {
-              "id": 650,
+              "id": 1054,
               "name": "Epigenomics",
               "children": [
                 {
-                  "id": 8505,
+                  "id": 8839,
                   "name": "Model/Format",
                   "children": [
                     {
-                      "id": 3188,
+                      "id": 7807,
                       "name": "ENA EMBL XSD",
                       "count": 1,
                       "selfCount": 6,
@@ -1093,7 +1093,7 @@
                       }
                     },
                     {
-                      "id": 6222,
+                      "id": 813,
                       "name": "bedMethyl",
                       "count": 1,
                       "selfCount": 6,
@@ -1102,7 +1102,7 @@
                       }
                     },
                     {
-                      "id": 487,
+                      "id": 3476,
                       "name": "bigBed",
                       "count": 1,
                       "selfCount": 6,
@@ -1111,7 +1111,7 @@
                       }
                     },
                     {
-                      "id": 799,
+                      "id": 5861,
                       "name": "bigWig",
                       "count": 1,
                       "selfCount": 6,
@@ -1120,7 +1120,7 @@
                       }
                     },
                     {
-                      "id": 3795,
+                      "id": 6531,
                       "name": "bedpe",
                       "count": 1,
                       "selfCount": 6,
@@ -1129,7 +1129,7 @@
                       }
                     },
                     {
-                      "id": 7436,
+                      "id": 6706,
                       "name": "BED",
                       "count": 1,
                       "selfCount": 6,
@@ -1145,11 +1145,11 @@
                   }
                 },
                 {
-                  "id": 1264,
+                  "id": 6247,
                   "name": "Terminology Artefact",
                   "children": [
                     {
-                      "id": 4765,
+                      "id": 4143,
                       "name": "GENEPIO",
                       "count": 1,
                       "selfCount": 2,
@@ -1158,7 +1158,7 @@
                       }
                     },
                     {
-                      "id": 2516,
+                      "id": 2342,
                       "name": "ORNASEQ",
                       "count": 1,
                       "selfCount": 2,
@@ -1174,11 +1174,11 @@
                   }
                 },
                 {
-                  "id": 9102,
+                  "id": 4939,
                   "name": "Identifier Schema",
                   "children": [
                     {
-                      "id": 7859,
+                      "id": 37,
                       "name": "SAMN",
                       "count": 1,
                       "selfCount": 2,
@@ -1187,7 +1187,7 @@
                       }
                     },
                     {
-                      "id": 3626,
+                      "id": 7684,
                       "name": "PRJNA",
                       "count": 1,
                       "selfCount": 2,
@@ -1218,29 +1218,29 @@
         }
       ],
       "count": 131,
-      "selfCount": 14,
+      "selfCount": 15,
       "extra": {
         "rank": "Application Technology"
       }
     },
     {
-      "id": 6149,
+      "id": 766,
       "name": "Array Sequencing",
       "children": [
         {
-          "id": 7093,
+          "id": 1673,
           "name": "Genomics",
           "children": [
             {
-              "id": 6449,
+              "id": 7385,
               "name": "Transcriptomics",
               "children": [
                 {
-                  "id": 5779,
+                  "id": 7898,
                   "name": "Reporting Guideline",
                   "children": [
                     {
-                      "id": 2053,
+                      "id": 4226,
                       "name": "MIAME",
                       "count": 1,
                       "selfCount": 2,
@@ -1249,7 +1249,7 @@
                       }
                     },
                     {
-                      "id": 9878,
+                      "id": 3951,
                       "name": "MAGE-TAB",
                       "count": 1,
                       "selfCount": 2,
@@ -1280,29 +1280,29 @@
         }
       ],
       "count": 6,
-      "selfCount": 14,
+      "selfCount": 15,
       "extra": {
         "rank": "Application Technology"
       }
     },
     {
-      "id": 5701,
+      "id": 9076,
       "name": "High-Throughput Sequencing",
       "children": [
         {
-          "id": 5678,
+          "id": 8700,
           "name": "Genomics",
           "children": [
             {
-              "id": 235,
+              "id": 5323,
               "name": "Genomics",
               "children": [
                 {
-                  "id": 8116,
+                  "id": 7223,
                   "name": "Reporting Guideline",
                   "children": [
                     {
-                      "id": 3815,
+                      "id": 8422,
                       "name": "MINSEQE",
                       "count": 1,
                       "selfCount": 1,
@@ -1318,11 +1318,11 @@
                   }
                 },
                 {
-                  "id": 794,
+                  "id": 4206,
                   "name": "Multi-Standard Applicable",
                   "children": [
                     {
-                      "id": 537,
+                      "id": 9117,
                       "name": "WGS QC",
                       "count": 1,
                       "selfCount": 1,
@@ -1338,11 +1338,11 @@
                   }
                 },
                 {
-                  "id": 6301,
+                  "id": 9005,
                   "name": "Model/Format",
                   "children": [
                     {
-                      "id": 9275,
+                      "id": 9544,
                       "name": "CRAM",
                       "count": 1,
                       "selfCount": 1,
@@ -1365,15 +1365,15 @@
               }
             },
             {
-              "id": 2815,
+              "id": 6313,
               "name": "Transcriptomics",
               "children": [
                 {
-                  "id": 9076,
+                  "id": 178,
                   "name": "Reporting Guideline",
                   "children": [
                     {
-                      "id": 1921,
+                      "id": 6865,
                       "name": "MINSEQE",
                       "count": 1,
                       "selfCount": 1,
@@ -1389,11 +1389,11 @@
                   }
                 },
                 {
-                  "id": 7593,
+                  "id": 5956,
                   "name": "Model/Format",
                   "children": [
                     {
-                      "id": 9198,
+                      "id": 8499,
                       "name": "CRAM",
                       "count": 1,
                       "selfCount": 1,
@@ -1416,15 +1416,15 @@
               }
             },
             {
-              "id": 8107,
+              "id": 2548,
               "name": "Multi-omics Applicable",
               "children": [
                 {
-                  "id": 5733,
+                  "id": 2566,
                   "name": "Identifier Schema",
                   "children": [
                     {
-                      "id": 8199,
+                      "id": 8918,
                       "name": "SRA ID",
                       "count": 1,
                       "selfCount": 1,
@@ -1455,29 +1455,29 @@
         }
       ],
       "count": 17,
-      "selfCount": 14,
+      "selfCount": 15,
       "extra": {
         "rank": "Application Technology"
       }
     },
     {
-      "id": 5908,
+      "id": 5894,
       "name": "RNA Sequencing",
       "children": [
         {
-          "id": 1019,
+          "id": 8799,
           "name": "Genomics",
           "children": [
             {
-              "id": 6597,
+              "id": 1775,
               "name": "Transcriptomics",
               "children": [
                 {
-                  "id": 714,
+                  "id": 7875,
                   "name": "Reporting Guideline",
                   "children": [
                     {
-                      "id": 8945,
+                      "id": 5022,
                       "name": "MiAIRR",
                       "count": 1,
                       "selfCount": 2,
@@ -1486,7 +1486,7 @@
                       }
                     },
                     {
-                      "id": 4773,
+                      "id": 4356,
                       "name": "minSCe",
                       "count": 1,
                       "selfCount": 2,
@@ -1509,15 +1509,15 @@
               }
             },
             {
-              "id": 8150,
+              "id": 7492,
               "name": "Genomics",
               "children": [
                 {
-                  "id": 6312,
+                  "id": 9170,
                   "name": "Model/Format",
                   "children": [
                     {
-                      "id": 7103,
+                      "id": 8271,
                       "name": "ISO/TS 22690:2021",
                       "count": 1,
                       "selfCount": 1,
@@ -1548,29 +1548,29 @@
         }
       ],
       "count": 9,
-      "selfCount": 14,
+      "selfCount": 15,
       "extra": {
         "rank": "Application Technology"
       }
     },
     {
-      "id": 3395,
+      "id": 7508,
       "name": "DNA Sequencing",
       "children": [
         {
-          "id": 2982,
+          "id": 5309,
           "name": "Genomics",
           "children": [
             {
-              "id": 6083,
+              "id": 9572,
               "name": "Epigenomics",
               "children": [
                 {
-                  "id": 1329,
+                  "id": 783,
                   "name": "Terminology Artefact",
                   "children": [
                     {
-                      "id": 1703,
+                      "id": 693,
                       "name": "EGO",
                       "count": 1,
                       "selfCount": 1,
@@ -1593,15 +1593,15 @@
               }
             },
             {
-              "id": 1091,
+              "id": 1325,
               "name": "Genomics",
               "children": [
                 {
-                  "id": 745,
+                  "id": 6545,
                   "name": "Model/Format",
                   "children": [
                     {
-                      "id": 6323,
+                      "id": 2634,
                       "name": "ISO/TS 4424:2023",
                       "count": 1,
                       "selfCount": 4,
@@ -1610,7 +1610,7 @@
                       }
                     },
                     {
-                      "id": 3920,
+                      "id": 5762,
                       "name": "ISO/TS 4425:2023",
                       "count": 1,
                       "selfCount": 4,
@@ -1619,7 +1619,7 @@
                       }
                     },
                     {
-                      "id": 9355,
+                      "id": 1432,
                       "name": "ISO/TS 22692:2020",
                       "count": 1,
                       "selfCount": 4,
@@ -1628,7 +1628,7 @@
                       }
                     },
                     {
-                      "id": 6929,
+                      "id": 6208,
                       "name": "ISO/TS 23357:2023",
                       "count": 1,
                       "selfCount": 4,
@@ -1659,29 +1659,29 @@
         }
       ],
       "count": 11,
-      "selfCount": 14,
+      "selfCount": 15,
       "extra": {
         "rank": "Application Technology"
       }
     },
     {
-      "id": 9274,
+      "id": 4353,
       "name": "Other",
       "children": [
         {
-          "id": 2986,
+          "id": 7449,
           "name": "Genomics",
           "children": [
             {
-              "id": 3491,
+              "id": 5955,
               "name": "Multi-omics Applicable",
               "children": [
                 {
-                  "id": 6282,
+                  "id": 1893,
                   "name": "Reporting Guideline",
                   "children": [
                     {
-                      "id": 3626,
+                      "id": 9707,
                       "name": "MIBiG",
                       "count": 1,
                       "selfCount": 1,
@@ -1711,19 +1711,19 @@
           }
         },
         {
-          "id": 8801,
+          "id": 6420,
           "name": "Proteomics",
           "children": [
             {
-              "id": 6389,
+              "id": 7253,
               "name": "Proteomics",
               "children": [
                 {
-                  "id": 7244,
+                  "id": 9340,
                   "name": "Identifier Schema",
                   "children": [
                     {
-                      "id": 1632,
+                      "id": 2642,
                       "name": "PDB ID",
                       "count": 1,
                       "selfCount": 1,
@@ -1754,29 +1754,29 @@
         }
       ],
       "count": 9,
-      "selfCount": 14,
+      "selfCount": 15,
       "extra": {
         "rank": "Application Technology"
       }
     },
     {
-      "id": 3710,
+      "id": 1103,
       "name": "High-Throughput Sequencing (HTS)",
       "children": [
         {
-          "id": 2372,
+          "id": 6919,
           "name": "Genomics",
           "children": [
             {
-              "id": 6561,
+              "id": 4941,
               "name": "Genomics/Transcriptomics/Epigenomics",
               "children": [
                 {
-                  "id": 6990,
+                  "id": 3870,
                   "name": "Reporting Guideline",
                   "children": [
                     {
-                      "id": 5516,
+                      "id": 7711,
                       "name": "MAMS",
                       "count": 1,
                       "selfCount": 1,
@@ -1807,29 +1807,82 @@
         }
       ],
       "count": 5,
-      "selfCount": 14,
+      "selfCount": 15,
       "extra": {
         "rank": "Application Technology"
       }
     },
     {
-      "id": 2626,
+      "id": 1919,
+      "name": "Next-Generation Sequencing (NGS)",
+      "children": [
+        {
+          "id": 6664,
+          "name": "Genomics",
+          "children": [
+            {
+              "id": 2462,
+              "name": "Genomics/Transcriptomics",
+              "children": [
+                {
+                  "id": 5014,
+                  "name": "Reporting Guideline",
+                  "children": [
+                    {
+                      "id": 7330,
+                      "name": "MimarksCMisip",
+                      "count": 1,
+                      "selfCount": 1,
+                      "extra": {
+                        "rank": "Reporting Guideline"
+                      }
+                    }
+                  ],
+                  "count": 2,
+                  "selfCount": 1,
+                  "extra": {
+                    "rank": "Genomics/Transcriptomics"
+                  }
+                }
+              ],
+              "count": 3,
+              "selfCount": 1,
+              "extra": {
+                "rank": "Genomics"
+              }
+            }
+          ],
+          "count": 4,
+          "selfCount": 3,
+          "extra": {
+            "rank": "Next-Generation Sequencing (NGS)"
+          }
+        }
+      ],
+      "count": 5,
+      "selfCount": 15,
+      "extra": {
+        "rank": "Application Technology"
+      }
+    },
+    {
+      "id": 7180,
       "name": "Mass Spectrometry (general)",
       "children": [
         {
-          "id": 2639,
+          "id": 2771,
           "name": "Proteomics",
           "children": [
             {
-              "id": 315,
+              "id": 5072,
               "name": "Multi-omics Applicable",
               "children": [
                 {
-                  "id": 7778,
+                  "id": 7428,
                   "name": "Terminology Artefact",
                   "children": [
                     {
-                      "id": 9852,
+                      "id": 289,
                       "name": "PSI-MS CV",
                       "count": 1,
                       "selfCount": 4,
@@ -1838,7 +1891,7 @@
                       }
                     },
                     {
-                      "id": 4052,
+                      "id": 5880,
                       "name": "MOD",
                       "count": 1,
                       "selfCount": 4,
@@ -1847,7 +1900,7 @@
                       }
                     },
                     {
-                      "id": 3519,
+                      "id": 3501,
                       "name": "PR",
                       "count": 1,
                       "selfCount": 4,
@@ -1856,7 +1909,7 @@
                       }
                     },
                     {
-                      "id": 8496,
+                      "id": 2331,
                       "name": "PSI-MI CV",
                       "count": 1,
                       "selfCount": 4,
@@ -1872,11 +1925,11 @@
                   }
                 },
                 {
-                  "id": 5224,
+                  "id": 2290,
                   "name": "Model/Format",
                   "children": [
                     {
-                      "id": 3933,
+                      "id": 5496,
                       "name": "mzQC",
                       "count": 1,
                       "selfCount": 3,
@@ -1885,7 +1938,7 @@
                       }
                     },
                     {
-                      "id": 767,
+                      "id": 5252,
                       "name": "imzML",
                       "count": 1,
                       "selfCount": 3,
@@ -1894,7 +1947,7 @@
                       }
                     },
                     {
-                      "id": 5036,
+                      "id": 5952,
                       "name": "MassQL",
                       "count": 1,
                       "selfCount": 3,
@@ -1910,11 +1963,11 @@
                   }
                 },
                 {
-                  "id": 7148,
+                  "id": 4905,
                   "name": "Reporting Guideline",
                   "children": [
                     {
-                      "id": 6189,
+                      "id": 7436,
                       "name": "MIAPE-MSI",
                       "count": 1,
                       "selfCount": 4,
@@ -1923,7 +1976,7 @@
                       }
                     },
                     {
-                      "id": 2947,
+                      "id": 2793,
                       "name": "MIABE",
                       "count": 1,
                       "selfCount": 4,
@@ -1932,7 +1985,7 @@
                       }
                     },
                     {
-                      "id": 9144,
+                      "id": 9874,
                       "name": "HPP 3.0",
                       "count": 1,
                       "selfCount": 4,
@@ -1941,7 +1994,7 @@
                       }
                     },
                     {
-                      "id": 9755,
+                      "id": 598,
                       "name": "HPG",
                       "count": 1,
                       "selfCount": 4,
@@ -1964,15 +2017,15 @@
               }
             },
             {
-              "id": 9455,
+              "id": 902,
               "name": "Proteomics",
               "children": [
                 {
-                  "id": 8210,
+                  "id": 7464,
                   "name": "Multi-Standard Applicable",
                   "children": [
                     {
-                      "id": 1613,
+                      "id": 7762,
                       "name": "mzML",
                       "count": 1,
                       "selfCount": 4,
@@ -1981,7 +2034,7 @@
                       }
                     },
                     {
-                      "id": 5167,
+                      "id": 5228,
                       "name": "mzTab",
                       "count": 1,
                       "selfCount": 4,
@@ -1990,7 +2043,7 @@
                       }
                     },
                     {
-                      "id": 4875,
+                      "id": 6253,
                       "name": "PRIDE formats",
                       "count": 1,
                       "selfCount": 4,
@@ -1999,7 +2052,7 @@
                       }
                     },
                     {
-                      "id": 3630,
+                      "id": 8908,
                       "name": "ProXI",
                       "count": 1,
                       "selfCount": 4,
@@ -2015,11 +2068,11 @@
                   }
                 },
                 {
-                  "id": 2209,
+                  "id": 1975,
                   "name": "Model/Format",
                   "children": [
                     {
-                      "id": 8477,
+                      "id": 7170,
                       "name": "mzMLb ",
                       "count": 1,
                       "selfCount": 16,
@@ -2028,7 +2081,7 @@
                       }
                     },
                     {
-                      "id": 4511,
+                      "id": 1127,
                       "name": "mzIdentML",
                       "count": 1,
                       "selfCount": 16,
@@ -2037,7 +2090,7 @@
                       }
                     },
                     {
-                      "id": 5115,
+                      "id": 801,
                       "name": "PEFF",
                       "count": 1,
                       "selfCount": 16,
@@ -2046,7 +2099,7 @@
                       }
                     },
                     {
-                      "id": 7012,
+                      "id": 8801,
                       "name": "mzSpecLib",
                       "count": 1,
                       "selfCount": 16,
@@ -2055,7 +2108,7 @@
                       }
                     },
                     {
-                      "id": 1696,
+                      "id": 8379,
                       "name": "SDRF",
                       "count": 1,
                       "selfCount": 16,
@@ -2064,7 +2117,7 @@
                       }
                     },
                     {
-                      "id": 7847,
+                      "id": 2733,
                       "name": "ProForma 2.0",
                       "count": 1,
                       "selfCount": 16,
@@ -2073,7 +2126,7 @@
                       }
                     },
                     {
-                      "id": 3906,
+                      "id": 8847,
                       "name": "mzPAF",
                       "count": 1,
                       "selfCount": 16,
@@ -2082,7 +2135,7 @@
                       }
                     },
                     {
-                      "id": 631,
+                      "id": 8793,
                       "name": "proBAM",
                       "count": 1,
                       "selfCount": 16,
@@ -2091,7 +2144,7 @@
                       }
                     },
                     {
-                      "id": 2934,
+                      "id": 7288,
                       "name": "MGF",
                       "count": 1,
                       "selfCount": 16,
@@ -2100,7 +2153,7 @@
                       }
                     },
                     {
-                      "id": 8792,
+                      "id": 3886,
                       "name": "FASTA",
                       "count": 1,
                       "selfCount": 16,
@@ -2109,7 +2162,7 @@
                       }
                     },
                     {
-                      "id": 8194,
+                      "id": 9619,
                       "name": "Proprietary Formats",
                       "count": 1,
                       "selfCount": 16,
@@ -2118,7 +2171,7 @@
                       }
                     },
                     {
-                      "id": 3297,
+                      "id": 1293,
                       "name": "RAW",
                       "count": 1,
                       "selfCount": 16,
@@ -2127,7 +2180,7 @@
                       }
                     },
                     {
-                      "id": 7053,
+                      "id": 7955,
                       "name": "proBED",
                       "count": 1,
                       "selfCount": 16,
@@ -2136,7 +2189,7 @@
                       }
                     },
                     {
-                      "id": 4425,
+                      "id": 9964,
                       "name": "TraML",
                       "count": 1,
                       "selfCount": 16,
@@ -2145,7 +2198,7 @@
                       }
                     },
                     {
-                      "id": 6435,
+                      "id": 50,
                       "name": "PRIDE-XML",
                       "count": 1,
                       "selfCount": 16,
@@ -2154,7 +2207,7 @@
                       }
                     },
                     {
-                      "id": 1757,
+                      "id": 2073,
                       "name": "mzPEAK",
                       "count": 1,
                       "selfCount": 16,
@@ -2170,11 +2223,11 @@
                   }
                 },
                 {
-                  "id": 9059,
+                  "id": 9231,
                   "name": "Identifier Schema",
                   "children": [
                     {
-                      "id": 1605,
+                      "id": 4524,
                       "name": "USI",
                       "count": 1,
                       "selfCount": 3,
@@ -2183,7 +2236,7 @@
                       }
                     },
                     {
-                      "id": 6914,
+                      "id": 5473,
                       "name": "UniProt ID",
                       "count": 1,
                       "selfCount": 3,
@@ -2192,7 +2245,7 @@
                       }
                     },
                     {
-                      "id": 6557,
+                      "id": 8550,
                       "name": "PXD ID",
                       "count": 1,
                       "selfCount": 3,
@@ -2208,11 +2261,11 @@
                   }
                 },
                 {
-                  "id": 915,
+                  "id": 7695,
                   "name": "Reporting Guideline",
                   "children": [
                     {
-                      "id": 9072,
+                      "id": 6288,
                       "name": "MIAPE",
                       "count": 1,
                       "selfCount": 10,
@@ -2221,7 +2274,7 @@
                       }
                     },
                     {
-                      "id": 451,
+                      "id": 8500,
                       "name": "MIAPE-MS",
                       "count": 1,
                       "selfCount": 10,
@@ -2230,7 +2283,7 @@
                       }
                     },
                     {
-                      "id": 9313,
+                      "id": 3463,
                       "name": "MIASSPE",
                       "count": 1,
                       "selfCount": 10,
@@ -2239,7 +2292,7 @@
                       }
                     },
                     {
-                      "id": 2936,
+                      "id": 8320,
                       "name": "MIAPE-Quant",
                       "count": 1,
                       "selfCount": 10,
@@ -2248,7 +2301,7 @@
                       }
                     },
                     {
-                      "id": 9812,
+                      "id": 3779,
                       "name": "MIAPE-GI",
                       "count": 1,
                       "selfCount": 10,
@@ -2257,7 +2310,7 @@
                       }
                     },
                     {
-                      "id": 2107,
+                      "id": 2281,
                       "name": "MIADE",
                       "count": 1,
                       "selfCount": 10,
@@ -2266,7 +2319,7 @@
                       }
                     },
                     {
-                      "id": 3599,
+                      "id": 6728,
                       "name": "MIAPAR",
                       "count": 1,
                       "selfCount": 10,
@@ -2275,7 +2328,7 @@
                       }
                     },
                     {
-                      "id": 4398,
+                      "id": 2731,
                       "name": "MIAPE-GE",
                       "count": 1,
                       "selfCount": 10,
@@ -2284,7 +2337,7 @@
                       }
                     },
                     {
-                      "id": 5558,
+                      "id": 7608,
                       "name": "MIAPE-CC",
                       "count": 1,
                       "selfCount": 10,
@@ -2293,7 +2346,7 @@
                       }
                     },
                     {
-                      "id": 9985,
+                      "id": 6444,
                       "name": "MassIVE.Quant",
                       "count": 1,
                       "selfCount": 10,
@@ -2316,15 +2369,15 @@
               }
             },
             {
-              "id": 9743,
+              "id": 808,
               "name": "Metaproteomics",
               "children": [
                 {
-                  "id": 2940,
+                  "id": 4504,
                   "name": "Model/Format",
                   "children": [
                     {
-                      "id": 4677,
+                      "id": 7764,
                       "name": "mzIdentML",
                       "count": 1,
                       "selfCount": 10,
@@ -2333,7 +2386,7 @@
                       }
                     },
                     {
-                      "id": 6787,
+                      "id": 9514,
                       "name": "PEFF",
                       "count": 1,
                       "selfCount": 10,
@@ -2342,7 +2395,7 @@
                       }
                     },
                     {
-                      "id": 1731,
+                      "id": 8585,
                       "name": "mzSpecLib",
                       "count": 1,
                       "selfCount": 10,
@@ -2351,7 +2404,7 @@
                       }
                     },
                     {
-                      "id": 8088,
+                      "id": 2072,
                       "name": "SDRF",
                       "count": 1,
                       "selfCount": 10,
@@ -2360,7 +2413,7 @@
                       }
                     },
                     {
-                      "id": 1449,
+                      "id": 4596,
                       "name": "ProForma 2.0",
                       "count": 1,
                       "selfCount": 10,
@@ -2369,7 +2422,7 @@
                       }
                     },
                     {
-                      "id": 914,
+                      "id": 4067,
                       "name": "mzPAF",
                       "count": 1,
                       "selfCount": 10,
@@ -2378,7 +2431,7 @@
                       }
                     },
                     {
-                      "id": 730,
+                      "id": 2051,
                       "name": "MGF",
                       "count": 1,
                       "selfCount": 10,
@@ -2387,7 +2440,7 @@
                       }
                     },
                     {
-                      "id": 2804,
+                      "id": 1482,
                       "name": "FASTA",
                       "count": 1,
                       "selfCount": 10,
@@ -2396,7 +2449,7 @@
                       }
                     },
                     {
-                      "id": 3315,
+                      "id": 5479,
                       "name": "Proprietary Formats",
                       "count": 1,
                       "selfCount": 10,
@@ -2405,7 +2458,7 @@
                       }
                     },
                     {
-                      "id": 6430,
+                      "id": 6957,
                       "name": "RAW",
                       "count": 1,
                       "selfCount": 10,
@@ -2421,11 +2474,11 @@
                   }
                 },
                 {
-                  "id": 1541,
+                  "id": 5128,
                   "name": "Identifier Schema",
                   "children": [
                     {
-                      "id": 3847,
+                      "id": 6562,
                       "name": "USI",
                       "count": 1,
                       "selfCount": 2,
@@ -2434,7 +2487,7 @@
                       }
                     },
                     {
-                      "id": 5927,
+                      "id": 3822,
                       "name": "UniProt ID",
                       "count": 1,
                       "selfCount": 2,
@@ -2450,11 +2503,11 @@
                   }
                 },
                 {
-                  "id": 863,
+                  "id": 1013,
                   "name": "Reporting Guideline",
                   "children": [
                     {
-                      "id": 6620,
+                      "id": 7860,
                       "name": "MIAPE",
                       "count": 1,
                       "selfCount": 3,
@@ -2463,7 +2516,7 @@
                       }
                     },
                     {
-                      "id": 4866,
+                      "id": 144,
                       "name": "MIAPE-MS",
                       "count": 1,
                       "selfCount": 3,
@@ -2472,7 +2525,7 @@
                       }
                     },
                     {
-                      "id": 2696,
+                      "id": 1595,
                       "name": "MIAPE-Quant",
                       "count": 1,
                       "selfCount": 3,
@@ -2502,19 +2555,19 @@
           }
         },
         {
-          "id": 6542,
+          "id": 102,
           "name": "Metabolomics",
           "children": [
             {
-              "id": 4116,
+              "id": 5747,
               "name": "Metabolomics",
               "children": [
                 {
-                  "id": 6099,
+                  "id": 2690,
                   "name": "Terminology Artefact",
                   "children": [
                     {
-                      "id": 2311,
+                      "id": 5280,
                       "name": "MSIO",
                       "count": 1,
                       "selfCount": 2,
@@ -2523,7 +2576,7 @@
                       }
                     },
                     {
-                      "id": 8996,
+                      "id": 6923,
                       "name": "CHEMINF",
                       "count": 1,
                       "selfCount": 2,
@@ -2539,11 +2592,11 @@
                   }
                 },
                 {
-                  "id": 6514,
+                  "id": 2072,
                   "name": "Model/Format",
                   "children": [
                     {
-                      "id": 4789,
+                      "id": 779,
                       "name": "mzTab-M",
                       "count": 1,
                       "selfCount": 6,
@@ -2552,7 +2605,7 @@
                       }
                     },
                     {
-                      "id": 9142,
+                      "id": 5845,
                       "name": "PSI-MI XML",
                       "count": 1,
                       "selfCount": 6,
@@ -2561,7 +2614,7 @@
                       }
                     },
                     {
-                      "id": 2504,
+                      "id": 9918,
                       "name": "PDBx/mmCIF",
                       "count": 1,
                       "selfCount": 6,
@@ -2570,7 +2623,7 @@
                       }
                     },
                     {
-                      "id": 4504,
+                      "id": 4372,
                       "name": "DAT",
                       "count": 1,
                       "selfCount": 6,
@@ -2579,7 +2632,7 @@
                       }
                     },
                     {
-                      "id": 3744,
+                      "id": 8511,
                       "name": "mwTab",
                       "count": 1,
                       "selfCount": 6,
@@ -2588,7 +2641,7 @@
                       }
                     },
                     {
-                      "id": 9281,
+                      "id": 9302,
                       "name": "MI-TAB",
                       "count": 1,
                       "selfCount": 6,
@@ -2604,11 +2657,11 @@
                   }
                 },
                 {
-                  "id": 9245,
+                  "id": 4705,
                   "name": "Multi-Standard Applicable",
                   "children": [
                     {
-                      "id": 1129,
+                      "id": 6920,
                       "name": "InChI",
                       "count": 1,
                       "selfCount": 3,
@@ -2617,7 +2670,7 @@
                       }
                     },
                     {
-                      "id": 1510,
+                      "id": 6786,
                       "name": "SMILES",
                       "count": 1,
                       "selfCount": 3,
@@ -2626,7 +2679,7 @@
                       }
                     },
                     {
-                      "id": 4140,
+                      "id": 6263,
                       "name": "InChIKey",
                       "count": 1,
                       "selfCount": 3,
@@ -2642,11 +2695,11 @@
                   }
                 },
                 {
-                  "id": 6656,
+                  "id": 7772,
                   "name": "Reporting Guideline",
                   "children": [
                     {
-                      "id": 5539,
+                      "id": 9613,
                       "name": "MIMIx",
                       "count": 1,
                       "selfCount": 3,
@@ -2655,7 +2708,7 @@
                       }
                     },
                     {
-                      "id": 9878,
+                      "id": 5090,
                       "name": "CIMR",
                       "count": 1,
                       "selfCount": 3,
@@ -2664,7 +2717,7 @@
                       }
                     },
                     {
-                      "id": 6182,
+                      "id": 1620,
                       "name": "ANDI-MS",
                       "count": 1,
                       "selfCount": 3,
@@ -2680,11 +2733,11 @@
                   }
                 },
                 {
-                  "id": 6636,
+                  "id": 4676,
                   "name": "Identifier Schema",
                   "children": [
                     {
-                      "id": 4397,
+                      "id": 20,
                       "name": "CAS RN",
                       "count": 1,
                       "selfCount": 5,
@@ -2693,7 +2746,7 @@
                       }
                     },
                     {
-                      "id": 6529,
+                      "id": 8724,
                       "name": "CID",
                       "count": 1,
                       "selfCount": 5,
@@ -2702,7 +2755,7 @@
                       }
                     },
                     {
-                      "id": 6647,
+                      "id": 3899,
                       "name": "IUPAC",
                       "count": 1,
                       "selfCount": 5,
@@ -2711,7 +2764,7 @@
                       }
                     },
                     {
-                      "id": 9108,
+                      "id": 641,
                       "name": "HMDB ID",
                       "count": 1,
                       "selfCount": 5,
@@ -2720,7 +2773,7 @@
                       }
                     },
                     {
-                      "id": 4431,
+                      "id": 6027,
                       "name": "RefMet",
                       "count": 1,
                       "selfCount": 5,
@@ -2743,15 +2796,15 @@
               }
             },
             {
-              "id": 2870,
+              "id": 2252,
               "name": "Multi-omics Applicable",
               "children": [
                 {
-                  "id": 7288,
+                  "id": 1666,
                   "name": "Multi-Standard Applicable",
                   "children": [
                     {
-                      "id": 5220,
+                      "id": 5282,
                       "name": "ChEBI",
                       "count": 1,
                       "selfCount": 1,
@@ -2767,11 +2820,11 @@
                   }
                 },
                 {
-                  "id": 1361,
+                  "id": 9658,
                   "name": "Model/Format",
                   "children": [
                     {
-                      "id": 5556,
+                      "id": 3922,
                       "name": "SDF",
                       "count": 1,
                       "selfCount": 11,
@@ -2780,7 +2833,7 @@
                       }
                     },
                     {
-                      "id": 2744,
+                      "id": 6931,
                       "name": "ISA-TAB",
                       "count": 1,
                       "selfCount": 11,
@@ -2789,7 +2842,7 @@
                       }
                     },
                     {
-                      "id": 7761,
+                      "id": 8692,
                       "name": "MSP",
                       "count": 1,
                       "selfCount": 11,
@@ -2798,7 +2851,7 @@
                       }
                     },
                     {
-                      "id": 9963,
+                      "id": 5256,
                       "name": "MGF",
                       "count": 1,
                       "selfCount": 11,
@@ -2807,7 +2860,7 @@
                       }
                     },
                     {
-                      "id": 9782,
+                      "id": 4187,
                       "name": "CDX",
                       "count": 1,
                       "selfCount": 11,
@@ -2816,7 +2869,7 @@
                       }
                     },
                     {
-                      "id": 4325,
+                      "id": 4068,
                       "name": "mzML",
                       "count": 1,
                       "selfCount": 11,
@@ -2825,7 +2878,7 @@
                       }
                     },
                     {
-                      "id": 7641,
+                      "id": 5775,
                       "name": "MDL Molfile",
                       "count": 1,
                       "selfCount": 11,
@@ -2834,7 +2887,7 @@
                       }
                     },
                     {
-                      "id": 9510,
+                      "id": 8465,
                       "name": "RAW",
                       "count": 1,
                       "selfCount": 11,
@@ -2843,7 +2896,7 @@
                       }
                     },
                     {
-                      "id": 2239,
+                      "id": 291,
                       "name": "XYZ",
                       "count": 1,
                       "selfCount": 11,
@@ -2852,7 +2905,7 @@
                       }
                     },
                     {
-                      "id": 8577,
+                      "id": 7916,
                       "name": "ThermoML",
                       "count": 1,
                       "selfCount": 11,
@@ -2861,7 +2914,7 @@
                       }
                     },
                     {
-                      "id": 5619,
+                      "id": 3411,
                       "name": "imzML",
                       "count": 1,
                       "selfCount": 11,
@@ -2877,11 +2930,11 @@
                   }
                 },
                 {
-                  "id": 9117,
+                  "id": 6872,
                   "name": "Terminology Artefact",
                   "children": [
                     {
-                      "id": 9608,
+                      "id": 5648,
                       "name": "OBI",
                       "count": 1,
                       "selfCount": 5,
@@ -2890,7 +2943,7 @@
                       }
                     },
                     {
-                      "id": 6211,
+                      "id": 9661,
                       "name": "CHMO",
                       "count": 1,
                       "selfCount": 5,
@@ -2899,7 +2952,7 @@
                       }
                     },
                     {
-                      "id": 635,
+                      "id": 376,
                       "name": "XLMOD",
                       "count": 1,
                       "selfCount": 5,
@@ -2908,7 +2961,7 @@
                       }
                     },
                     {
-                      "id": 3221,
+                      "id": 4519,
                       "name": "PSI-MS CV",
                       "count": 1,
                       "selfCount": 5,
@@ -2917,7 +2970,7 @@
                       }
                     },
                     {
-                      "id": 8171,
+                      "id": 2838,
                       "name": "ChAMP",
                       "count": 1,
                       "selfCount": 5,
@@ -2933,11 +2986,11 @@
                   }
                 },
                 {
-                  "id": 2604,
+                  "id": 854,
                   "name": "Identifier Schema",
                   "children": [
                     {
-                      "id": 5912,
+                      "id": 7203,
                       "name": "USI",
                       "count": 1,
                       "selfCount": 2,
@@ -2946,7 +2999,7 @@
                       }
                     },
                     {
-                      "id": 6567,
+                      "id": 347,
                       "name": "SPLASH",
                       "count": 1,
                       "selfCount": 2,
@@ -2962,11 +3015,11 @@
                   }
                 },
                 {
-                  "id": 8455,
+                  "id": 4455,
                   "name": "Reporting Guideline",
                   "children": [
                     {
-                      "id": 5320,
+                      "id": 1781,
                       "name": "MFIF",
                       "count": 1,
                       "selfCount": 4,
@@ -2975,7 +3028,7 @@
                       }
                     },
                     {
-                      "id": 262,
+                      "id": 2223,
                       "name": "MIABE",
                       "count": 1,
                       "selfCount": 4,
@@ -2984,7 +3037,7 @@
                       }
                     },
                     {
-                      "id": 4427,
+                      "id": 9398,
                       "name": "IUPAC-InChI",
                       "count": 1,
                       "selfCount": 4,
@@ -2993,7 +3046,7 @@
                       }
                     },
                     {
-                      "id": 5203,
+                      "id": 5059,
                       "name": "OORF-MRF",
                       "count": 1,
                       "selfCount": 4,
@@ -3016,15 +3069,15 @@
               }
             },
             {
-              "id": 7872,
+              "id": 5184,
               "name": "Lipidomics",
               "children": [
                 {
-                  "id": 4842,
+                  "id": 5530,
                   "name": "Multi-Standard Applicable",
                   "children": [
                     {
-                      "id": 3113,
+                      "id": 4729,
                       "name": "InChI",
                       "count": 1,
                       "selfCount": 4,
@@ -3033,7 +3086,7 @@
                       }
                     },
                     {
-                      "id": 5905,
+                      "id": 8212,
                       "name": "LM ID",
                       "count": 1,
                       "selfCount": 4,
@@ -3042,7 +3095,7 @@
                       }
                     },
                     {
-                      "id": 1604,
+                      "id": 6900,
                       "name": "SMILES",
                       "count": 1,
                       "selfCount": 4,
@@ -3051,7 +3104,7 @@
                       }
                     },
                     {
-                      "id": 5159,
+                      "id": 7781,
                       "name": "InChIKey",
                       "count": 1,
                       "selfCount": 4,
@@ -3067,11 +3120,11 @@
                   }
                 },
                 {
-                  "id": 5242,
+                  "id": 8851,
                   "name": "Identifier Schema",
                   "children": [
                     {
-                      "id": 1920,
+                      "id": 7525,
                       "name": "CAS RN",
                       "count": 1,
                       "selfCount": 4,
@@ -3080,7 +3133,7 @@
                       }
                     },
                     {
-                      "id": 8761,
+                      "id": 5180,
                       "name": "CID",
                       "count": 1,
                       "selfCount": 4,
@@ -3089,7 +3142,7 @@
                       }
                     },
                     {
-                      "id": 9148,
+                      "id": 2770,
                       "name": "IUPAC",
                       "count": 1,
                       "selfCount": 4,
@@ -3098,7 +3151,7 @@
                       }
                     },
                     {
-                      "id": 427,
+                      "id": 1752,
                       "name": "SLM",
                       "count": 1,
                       "selfCount": 4,
@@ -3114,11 +3167,11 @@
                   }
                 },
                 {
-                  "id": 9662,
+                  "id": 6973,
                   "name": "Terminology Artefact",
                   "children": [
                     {
-                      "id": 3424,
+                      "id": 1461,
                       "name": "CHEMINF",
                       "count": 1,
                       "selfCount": 2,
@@ -3127,7 +3180,7 @@
                       }
                     },
                     {
-                      "id": 8016,
+                      "id": 3756,
                       "name": "LION",
                       "count": 1,
                       "selfCount": 2,
@@ -3143,11 +3196,11 @@
                   }
                 },
                 {
-                  "id": 7117,
+                  "id": 9519,
                   "name": "Model/Format",
                   "children": [
                     {
-                      "id": 8675,
+                      "id": 7041,
                       "name": "PDBx/mmCIF",
                       "count": 1,
                       "selfCount": 1,
@@ -3163,11 +3216,11 @@
                   }
                 },
                 {
-                  "id": 4440,
+                  "id": 2456,
                   "name": "Reporting Guideline",
                   "children": [
                     {
-                      "id": 8148,
+                      "id": 6570,
                       "name": "LSI",
                       "count": 1,
                       "selfCount": 3,
@@ -3176,7 +3229,7 @@
                       }
                     },
                     {
-                      "id": 4465,
+                      "id": 9332,
                       "name": "mzTab-L",
                       "count": 1,
                       "selfCount": 3,
@@ -3185,7 +3238,7 @@
                       }
                     },
                     {
-                      "id": 8005,
+                      "id": 9095,
                       "name": "ANDI-MS",
                       "count": 1,
                       "selfCount": 3,
@@ -3216,29 +3269,29 @@
         }
       ],
       "count": 149,
-      "selfCount": 14,
+      "selfCount": 15,
       "extra": {
         "rank": "Application Technology"
       }
     },
     {
-      "id": 888,
+      "id": 6580,
       "name": "Ion Mobility Mass Spectrometry (IM-MS)",
       "children": [
         {
-          "id": 3537,
+          "id": 7922,
           "name": "Proteomics",
           "children": [
             {
-              "id": 8486,
+              "id": 8076,
               "name": "Proteomics",
               "children": [
                 {
-                  "id": 1786,
+                  "id": 1334,
                   "name": "Reporting Guideline",
                   "children": [
                     {
-                      "id": 5543,
+                      "id": 1405,
                       "name": "IM-MS/DIA-mzML",
                       "count": 1,
                       "selfCount": 1,
@@ -3269,29 +3322,29 @@
         }
       ],
       "count": 5,
-      "selfCount": 14,
+      "selfCount": 15,
       "extra": {
         "rank": "Application Technology"
       }
     },
     {
-      "id": 1055,
+      "id": 3022,
       "name": "Capillary Electrophoresis–Mass Spectrometry (CE-MS)",
       "children": [
         {
-          "id": 4225,
+          "id": 6781,
           "name": "Proteomics",
           "children": [
             {
-              "id": 9728,
+              "id": 9147,
               "name": "Proteomics",
               "children": [
                 {
-                  "id": 1168,
+                  "id": 9719,
                   "name": "Reporting Guideline",
                   "children": [
                     {
-                      "id": 1067,
+                      "id": 8889,
                       "name": "MIAPE-CE",
                       "count": 1,
                       "selfCount": 1,
@@ -3322,29 +3375,29 @@
         }
       ],
       "count": 5,
-      "selfCount": 14,
+      "selfCount": 15,
       "extra": {
         "rank": "Application Technology"
       }
     },
     {
-      "id": 3962,
+      "id": 6761,
       "name": "Nuclear Magnetic Resonance (NMR)",
       "children": [
         {
-          "id": 6790,
+          "id": 800,
           "name": "Metabolomics",
           "children": [
             {
-              "id": 8042,
+              "id": 9893,
               "name": "Multi-omics Applicable",
               "children": [
                 {
-                  "id": 3474,
+                  "id": 7614,
                   "name": "Model/Format",
                   "children": [
                     {
-                      "id": 6791,
+                      "id": 9462,
                       "name": "nmrML",
                       "count": 1,
                       "selfCount": 2,
@@ -3353,7 +3406,7 @@
                       }
                     },
                     {
-                      "id": 8566,
+                      "id": 7537,
                       "name": "ISA-TAB-Nano",
                       "count": 1,
                       "selfCount": 2,
@@ -3376,15 +3429,15 @@
               }
             },
             {
-              "id": 2149,
+              "id": 4733,
               "name": "Metabolomics",
               "children": [
                 {
-                  "id": 7846,
+                  "id": 7587,
                   "name": "Terminology Artefact",
                   "children": [
                     {
-                      "id": 7816,
+                      "id": 8840,
                       "name": "nmrCV",
                       "count": 1,
                       "selfCount": 1,
@@ -3415,29 +3468,29 @@
         }
       ],
       "count": 9,
-      "selfCount": 14,
+      "selfCount": 15,
       "extra": {
         "rank": "Application Technology"
       }
     },
     {
-      "id": 1956,
+      "id": 7400,
       "name": "Mass Spectrometry Imaging (MSI)",
       "children": [
         {
-          "id": 6325,
+          "id": 2093,
           "name": "Metabolomics",
           "children": [
             {
-              "id": 8101,
+              "id": 8915,
               "name": "Metabolomics",
               "children": [
                 {
-                  "id": 4365,
+                  "id": 7563,
                   "name": "Reporting Guideline",
                   "children": [
                     {
-                      "id": 6833,
+                      "id": 8618,
                       "name": "SMART",
                       "count": 1,
                       "selfCount": 1,
@@ -3460,15 +3513,15 @@
               }
             },
             {
-              "id": 764,
+              "id": 6975,
               "name": "Metabolomics/Lipidomics",
               "children": [
                 {
-                  "id": 9355,
+                  "id": 5153,
                   "name": "Model/Format",
                   "children": [
                     {
-                      "id": 4134,
+                      "id": 3696,
                       "name": "RFC 7946",
                       "count": 1,
                       "selfCount": 1,
@@ -3499,29 +3552,29 @@
         }
       ],
       "count": 8,
-      "selfCount": 14,
+      "selfCount": 15,
       "extra": {
         "rank": "Application Technology"
       }
     },
     {
-      "id": 4914,
+      "id": 2368,
       "name": "Time-of-Flight Mass Spectrometer (TOF)",
       "children": [
         {
-          "id": 2774,
+          "id": 7917,
           "name": "Metabolomics",
           "children": [
             {
-              "id": 3402,
+              "id": 4128,
               "name": "Multi-omics Applicable",
               "children": [
                 {
-                  "id": 2677,
+                  "id": 3895,
                   "name": "Model/Format",
                   "children": [
                     {
-                      "id": 8274,
+                      "id": 990,
                       "name": "ITA",
                       "count": 1,
                       "selfCount": 2,
@@ -3530,7 +3583,7 @@
                       }
                     },
                     {
-                      "id": 7726,
+                      "id": 8069,
                       "name": "ITM",
                       "count": 1,
                       "selfCount": 2,
@@ -3561,13 +3614,13 @@
         }
       ],
       "count": 6,
-      "selfCount": 14,
+      "selfCount": 15,
       "extra": {
         "rank": "Application Technology"
       }
     }
   ],
-  "count": 371,
+  "count": 376,
   "selfCount": 0,
   "extra": {
     "rank": "no rank",

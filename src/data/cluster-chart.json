@@ -872,6 +872,34 @@
       "count": 1
     },
     {
+      "name": "Next-Generation Sequencing (NGS)",
+      "children": [
+        {
+          "name": "Genomics",
+          "children": [
+            {
+              "name": "Genomics/Transcriptomics",
+              "children": [
+                {
+                  "name": "Reporting Guideline",
+                  "children": [
+                    {
+                      "name": "MimarksCMisip",
+                      "count": 1
+                    }
+                  ],
+                  "count": 1
+                }
+              ],
+              "count": 1
+            }
+          ],
+          "count": 1
+        }
+      ],
+      "count": 1
+    },
+    {
       "name": "Mass Spectrometry (general)",
       "children": [
         {
@@ -1716,5 +1744,5 @@
       "count": 2
     }
   ],
-  "count": 253
+  "count": 254
 }
