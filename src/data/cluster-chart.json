@@ -844,6 +844,34 @@
       "count": 2
     },
     {
+      "name": "High-Throughput Sequencing (HTS)",
+      "children": [
+        {
+          "name": "Genomics",
+          "children": [
+            {
+              "name": "Genomics/Transcriptomics/Epigenomics",
+              "children": [
+                {
+                  "name": "Reporting Guideline",
+                  "children": [
+                    {
+                      "name": "MAMS",
+                      "count": 1
+                    }
+                  ],
+                  "count": 1
+                }
+              ],
+              "count": 1
+            }
+          ],
+          "count": 1
+        }
+      ],
+      "count": 1
+    },
+    {
       "name": "Mass Spectrometry (general)",
       "children": [
         {
@@ -1688,5 +1716,5 @@
       "count": 2
     }
   ],
-  "count": 252
+  "count": 253
 }

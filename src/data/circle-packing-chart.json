@@ -382,9 +382,13 @@
             {
               "name": "minSCe",
               "count": 1
+            },
+            {
+              "name": "MAMS",
+              "count": 1
             }
           ],
-          "count": 31
+          "count": 32
         },
         {
           "name": "Multi-Standard Applicable",
@@ -427,7 +431,7 @@
           "count": 6
         }
       ],
-      "count": 98
+      "count": 99
     },
     {
       "name": "Proteomics",
@@ -1228,5 +1232,5 @@
       "count": 70
     }
   ],
-  "count": 269
+  "count": 270
 }

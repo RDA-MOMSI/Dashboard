@@ -388,9 +388,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Identifier Schema",
@@ -423,7 +427,7 @@
                   "count": 6
                 }
               ],
-              "count": 97
+              "count": 98
             },
             {
               "name": "Proteomics",
@@ -1114,7 +1118,7 @@
               "count": 47
             }
           ],
-          "count": 245
+          "count": 246
         },
         {
           "name": "All of the above",
@@ -1450,9 +1454,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Multi-Standard Applicable",
@@ -1545,7 +1553,7 @@
                   "count": 6
                 }
               ],
-              "count": 98
+              "count": 99
             },
             {
               "name": "Proteomics",
@@ -2264,7 +2272,7 @@
               "count": 70
             }
           ],
-          "count": 253
+          "count": 254
         },
         {
           "name": "Experimental Design",
@@ -2398,9 +2406,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Model/Format",
@@ -2685,7 +2697,7 @@
                   "count": 6
                 }
               ],
-              "count": 97
+              "count": 98
             },
             {
               "name": "Proteomics",
@@ -3114,7 +3126,7 @@
               "count": 58
             }
           ],
-          "count": 190
+          "count": 191
         },
         {
           "name": "N/A",
@@ -3450,12 +3462,16 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 }
               ],
-              "count": 80
+              "count": 81
             },
             {
               "name": "Proteomics",
@@ -3862,7 +3878,7 @@
               "count": 64
             }
           ],
-          "count": 166
+          "count": 167
         },
         {
           "name": "Other",
@@ -4040,7 +4056,7 @@
           "count": 34
         }
       ],
-      "count": 888
+      "count": 892
     },
     {
       "name": "Collection",
@@ -4429,9 +4445,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Identifier Schema",
@@ -4464,7 +4484,7 @@
                   "count": 6
                 }
               ],
-              "count": 97
+              "count": 98
             },
             {
               "name": "Proteomics",
@@ -4995,7 +5015,7 @@
               "count": 38
             }
           ],
-          "count": 211
+          "count": 212
         },
         {
           "name": "All of the above",
@@ -5331,9 +5351,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Multi-Standard Applicable",
@@ -5396,7 +5420,7 @@
                   "count": 11
                 }
               ],
-              "count": 92
+              "count": 93
             },
             {
               "name": "Proteomics",
@@ -6079,7 +6103,7 @@
               "count": 68
             }
           ],
-          "count": 241
+          "count": 242
         },
         {
           "name": "N/A",
@@ -6495,12 +6519,16 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 }
               ],
-              "count": 97
+              "count": 98
             },
             {
               "name": "Proteomics",
@@ -7301,7 +7329,7 @@
               "count": 70
             }
           ],
-          "count": 268
+          "count": 269
         },
         {
           "name": "Sample Preparation",
@@ -7435,9 +7463,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Terminology Artefact",
@@ -7520,7 +7552,7 @@
                   "count": 6
                 }
               ],
-              "count": 48
+              "count": 49
             },
             {
               "name": "Proteomics",
@@ -7899,10 +7931,10 @@
               "count": 47
             }
           ],
-          "count": 130
+          "count": 131
         }
       ],
-      "count": 850
+      "count": 854
     },
     {
       "name": "Processing",
@@ -8089,9 +8121,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Multi-Standard Applicable",
@@ -8306,7 +8342,7 @@
                   "count": 49
                 }
               ],
-              "count": 92
+              "count": 93
             },
             {
               "name": "Proteomics",
@@ -8779,7 +8815,7 @@
               "count": 45
             }
           ],
-          "count": 193
+          "count": 194
         },
         {
           "name": "Metadata Collection",
@@ -9115,9 +9151,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Terminology Artefact",
@@ -9200,7 +9240,7 @@
                   "count": 6
                 }
               ],
-              "count": 97
+              "count": 98
             },
             {
               "name": "Proteomics",
@@ -9921,7 +9961,7 @@
               "count": 64
             }
           ],
-          "count": 254
+          "count": 255
         },
         {
           "name": "Data Feature Detection/Identification",
@@ -10257,9 +10297,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Identifier Schema",
@@ -10342,7 +10386,7 @@
                   "count": 11
                 }
               ],
-              "count": 97
+              "count": 98
             },
             {
               "name": "Proteomics",
@@ -10734,7 +10778,7 @@
               "count": 0
             }
           ],
-          "count": 178
+          "count": 179
         },
         {
           "name": "Data Pre-Processing",
@@ -12096,7 +12140,7 @@
           "count": 188
         }
       ],
-      "count": 923
+      "count": 926
     },
     {
       "name": "Analysis",
@@ -12283,9 +12327,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Model/Format",
@@ -12500,7 +12548,7 @@
                   "count": 1
                 }
               ],
-              "count": 92
+              "count": 93
             },
             {
               "name": "Proteomics",
@@ -13079,7 +13127,7 @@
               "count": 51
             }
           ],
-          "count": 218
+          "count": 219
         },
         {
           "name": "Other",
@@ -13415,12 +13463,16 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 }
               ],
-              "count": 80
+              "count": 81
             },
             {
               "name": "Proteomics",
@@ -14121,7 +14173,7 @@
               "count": 68
             }
           ],
-          "count": 232
+          "count": 233
         },
         {
           "name": "Interpretation Analysis",
@@ -14255,9 +14307,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Model/Format",
@@ -14512,7 +14568,7 @@
                   "count": 11
                 }
               ],
-              "count": 91
+              "count": 92
             },
             {
               "name": "Proteomics",
@@ -15225,7 +15281,7 @@
               "count": 58
             }
           ],
-          "count": 246
+          "count": 247
         },
         {
           "name": "Quantitative Analysis",
@@ -15741,12 +15797,16 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 }
               ],
-              "count": 31
+              "count": 32
             },
             {
               "name": "Proteomics",
@@ -15956,7 +16016,7 @@
               "count": 0
             }
           ],
-          "count": 74
+          "count": 75
         },
         {
           "name": "Software Specific",
@@ -16669,9 +16729,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Terminology Artefact",
@@ -16724,7 +16788,7 @@
                   "count": 11
                 }
               ],
-              "count": 97
+              "count": 98
             },
             {
               "name": "Proteomics",
@@ -17273,10 +17337,10 @@
               "count": 70
             }
           ],
-          "count": 214
+          "count": 215
         }
       ],
-      "count": 1143
+      "count": 1148
     },
     {
       "name": "Preservation",
@@ -17463,9 +17527,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Model/Format",
@@ -17710,7 +17778,7 @@
                   "count": 6
                 }
               ],
-              "count": 98
+              "count": 99
             },
             {
               "name": "Proteomics",
@@ -18489,7 +18557,7 @@
               "count": 70
             }
           ],
-          "count": 265
+          "count": 266
         },
         {
           "name": "Metadata Storage or Exchange",
@@ -18825,9 +18893,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Terminology Artefact",
@@ -18880,7 +18952,7 @@
                   "count": 11
                 }
               ],
-              "count": 91
+              "count": 92
             },
             {
               "name": "Proteomics",
@@ -19623,7 +19695,7 @@
               "count": 64
             }
           ],
-          "count": 252
+          "count": 253
         },
         {
           "name": "Data (raw, processed, generated) Storage",
@@ -19989,12 +20061,16 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 }
               ],
-              "count": 86
+              "count": 87
             },
             {
               "name": "Proteomics",
@@ -20411,7 +20487,7 @@
               "count": 4
             }
           ],
-          "count": 173
+          "count": 174
         },
         {
           "name": "N/A",
@@ -20545,12 +20621,16 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 }
               ],
-              "count": 31
+              "count": 32
             },
             {
               "name": "Proteomics",
@@ -20717,7 +20797,7 @@
               "count": 4
             }
           ],
-          "count": 63
+          "count": 64
         },
         {
           "name": "Metadata Storage",
@@ -20851,12 +20931,16 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 }
               ],
-              "count": 31
+              "count": 32
             },
             {
               "name": "Proteomics",
@@ -21050,10 +21134,10 @@
               "count": 17
             }
           ],
-          "count": 70
+          "count": 71
         }
       ],
-      "count": 823
+      "count": 828
     },
     {
       "name": "Sharing",
@@ -21442,12 +21526,16 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 }
               ],
-              "count": 91
+              "count": 92
             },
             {
               "name": "Proteomics",
@@ -22144,7 +22232,7 @@
               "count": 64
             }
           ],
-          "count": 242
+          "count": 243
         },
         {
           "name": "All of the above",
@@ -22480,9 +22568,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Multi-Standard Applicable",
@@ -22525,7 +22617,7 @@
                   "count": 6
                 }
               ],
-              "count": 87
+              "count": 88
             },
             {
               "name": "Proteomics",
@@ -23154,7 +23246,7 @@
               "count": 70
             }
           ],
-          "count": 221
+          "count": 222
         },
         {
           "name": "Repository (machine-readable)",
@@ -23288,9 +23380,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Model/Format",
@@ -23575,7 +23671,7 @@
                   "count": 11
                 }
               ],
-              "count": 97
+              "count": 98
             },
             {
               "name": "Proteomics",
@@ -24190,7 +24286,7 @@
               "count": 40
             }
           ],
-          "count": 229
+          "count": 230
         },
         {
           "name": "Article (human-readable)",
@@ -24324,12 +24420,16 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 }
               ],
-              "count": 31
+              "count": 32
             },
             {
               "name": "Proteomics",
@@ -24547,7 +24647,7 @@
               "count": 0
             }
           ],
-          "count": 76
+          "count": 77
         },
         {
           "name": "N/A",
@@ -24681,12 +24781,16 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 }
               ],
-              "count": 31
+              "count": 32
             },
             {
               "name": "Proteomics",
@@ -24704,7 +24808,7 @@
               "count": 0
             }
           ],
-          "count": 31
+          "count": 32
         },
         {
           "name": "Other",
@@ -24903,7 +25007,7 @@
           "count": 39
         }
       ],
-      "count": 838
+      "count": 843
     },
     {
       "name": "Reuse",
@@ -25090,9 +25194,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Model/Format",
@@ -25327,7 +25435,7 @@
                   "count": 6
                 }
               ],
-              "count": 97
+              "count": 98
             },
             {
               "name": "Proteomics",
@@ -26092,7 +26200,7 @@
               "count": 68
             }
           ],
-          "count": 262
+          "count": 263
         },
         {
           "name": "Uncertain",
@@ -26700,9 +26808,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Model/Format",
@@ -26947,7 +27059,7 @@
                   "count": 6
                 }
               ],
-              "count": 87
+              "count": 88
             },
             {
               "name": "Proteomics",
@@ -27390,7 +27502,7 @@
               "count": 21
             }
           ],
-          "count": 179
+          "count": 180
         },
         {
           "name": "Not Required for Reuse",
@@ -27726,9 +27838,13 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 },
                 {
                   "name": "Terminology Artefact",
@@ -27781,7 +27897,7 @@
                   "count": 11
                 }
               ],
-              "count": 91
+              "count": 92
             },
             {
               "name": "Proteomics",
@@ -28270,7 +28386,7 @@
               "count": 17
             }
           ],
-          "count": 196
+          "count": 197
         },
         {
           "name": "Recommended for Reuse",
@@ -28656,12 +28772,16 @@
                     {
                       "name": "minSCe",
                       "count": 1
+                    },
+                    {
+                      "name": "MAMS",
+                      "count": 1
                     }
                   ],
-                  "count": 31
+                  "count": 32
                 }
               ],
-              "count": 91
+              "count": 92
             },
             {
               "name": "Proteomics",
@@ -29258,7 +29378,7 @@
               "count": 34
             }
           ],
-          "count": 217
+          "count": 218
         },
         {
           "name": "Other",
@@ -29683,8 +29803,8 @@
           "count": 21
         }
       ],
-      "count": 1043
+      "count": 1047
     }
   ],
-  "count": 6508
+  "count": 6538
 }
