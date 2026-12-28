@@ -2678,6 +2678,35 @@
       "CRediT": "Data curation; Writing - original draft",
       "Contributor": "lnanderson",
       "Identifier": "MOMSI_G:00098"
+    },
+    {
+      "Standard Type": "Reporting Guideline",
+      "Status": "Established/Maintained",
+      "Country": "United States",
+      "Domain Class/Subclass": "Genomics/Transcriptomics",
+      "Application Technology": "Next-Generation Sequencing (NGS)",
+      "Standard Name": "Minimum Information for any Marker Sequence-specimen with Stable Isotope Probing",
+      "Acronym/Short Name": "MimarksCMisip",
+      "Planning": "Experimental Design",
+      "Collection": "Sample Preparation",
+      "Processing": "Metadata Collection",
+      "Analysis": "Interpretation Analysis",
+      "Preservation": "Metadata Storage",
+      "Sharing": "All of the above",
+      "Reuse": "Conditional based on linked standards",
+      "Meets Criteria": [
+        "Meets criteria for the MOMSI Standards Collection at FAIRsharing"
+      ],
+      "Active Affiliation(s)": "The Genomic Standards Consortium (GSC)",
+      "Homepage": "https://genomicsstandardsconsortium.github.io/mixs/0010015",
+      "Reference Article Citation (DOI)": "https://doi.org/10.1093/gigascience/giae071",
+      "Reference Source Code (DOI or URL)": "https://github.com/GenomicsStandardsConsortium/mixs/tree/main/mixs-templates/MimarksCMisip_plus_combinations",
+      "FAIRsharing Record (DOI or URL)": "https://fairsharing.org/9528",
+      "Contributor Name": "Lindsey N. Anderson",
+      "Contributor ORCID ID": "0000-0002-8741-7823",
+      "CRediT": "Data curation; Writing - original draft",
+      "Contributor": "lnanderson",
+      "Identifier": "MOMSI_G:00099"
     }
   ],
   "metabolomics": [
